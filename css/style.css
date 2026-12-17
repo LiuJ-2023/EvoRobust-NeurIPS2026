@@ -685,13 +685,7 @@ img {
    Speakers & Organizers Cards
    ================================ */
 
-.speakers-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 28px;
-}
-
+.speakers-grid,
 .organizers-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -699,9 +693,6 @@ img {
 }
 
 .speaker-card {
-    flex: 0 1 calc(25% - 21px);
-    max-width: 280px;
-    min-width: 240px;
     background-color: var(--color-bg);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
@@ -907,11 +898,7 @@ img {
         grid-column: span 1;
     }
 
-    .speaker-card {
-        flex: 0 1 calc(50% - 14px);
-        max-width: none;
-    }
-
+    .speakers-grid,
     .organizers-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -985,12 +972,8 @@ img {
         grid-column: span 1;
     }
 
-    .speaker-card {
-        flex: 1 1 100%;
-        max-width: 100%;
-    }
-
     .questions-grid,
+    .speakers-grid,
     .organizers-grid,
     .committee-grid {
         grid-template-columns: 1fr;
@@ -1045,9 +1028,5 @@ img {
 
     .topic-card {
         grid-column: span 2;
-    }
-
-    .organizers-grid {
-        grid-template-columns: repeat(5, 1fr);
     }
 }
